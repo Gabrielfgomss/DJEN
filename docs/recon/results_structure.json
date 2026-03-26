@@ -1,0 +1,99 @@
+{
+  "tables": [
+    {
+      "id": "",
+      "className": "",
+      "rows": 5,
+      "headers": [],
+      "firstRowCells": [
+        "REQUERENTE",
+        ": INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+      ]
+    }
+  ],
+  "lists": [
+    {
+      "tag": "MAT-LIST",
+      "className": "mat-list mat-list-base",
+      "childCount": 2,
+      "textPreview": " Início\n Comunicações\n Sobre\n API"
+    },
+    {
+      "tag": "DIV",
+      "className": "card card-w-title nomarginorpadding",
+      "childCount": 1,
+      "textPreview": "Teor da comunicação\nTodas as instituições\nCNJ - Conselho Nacional de Justiça\nPJeCor - Corregedorias\nSistema Eletrônico de Execução Unificado\nCJF - Conselho da Justiça Federal\nCSJT - Conselho Superior "
+    },
+    {
+      "tag": "DIV",
+      "className": "mat-tab-list",
+      "childCount": 2,
+      "textPreview": "CJF\n1\nPJeCor\n1\nSEEU\n1\nSTJ\n1\nSTM\n1"
+    },
+    {
+      "tag": "ARTICLE",
+      "className": "card fadeIn",
+      "childCount": 2,
+      "textPreview": "Processo 5010842-67.2024.4.03.6183\nÓrgão: PRESIDÊNCIA\nData de disponibilização: 26/03/2026\nTipo de comunicação: Citação\nMeio: Diário de Justiça Eletrônico Nacional\nInteiro teor: Clique aqui\nParte(s)\nA"
+    },
+    {
+      "tag": "DIV",
+      "className": "card-header",
+      "childCount": 3,
+      "textPreview": "Processo 5010842-67.2024.4.03.6183"
+    }
+  ],
+  "pagination": [
+    {
+      "tag": "DIV",
+      "text": "12345",
+      "className": "uikit-paginator"
+    },
+    {
+      "tag": "DIV",
+      "text": "12345",
+      "className": "ui-paginator ui-widget ui-widget-header ui-unselectable-text ui-helper-clearfix ng-star-inserted"
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "className": "ui-paginator-first ui-paginator-element ui-state-default ui-corner-all ui-state-disabled"
+    },
+    {
+      "tag": "SPAN",
+      "text": "",
+      "className": "ui-paginator-icon pi pi-step-backward"
+    },
+    {
+      "tag": "A",
+      "text": "",
+      "className": "ui-paginator-prev ui-paginator-element ui-state-default ui-corner-all ui-state-disabled"
+    },
+    {
+      "tag": "SPAN",
+      "text": "",
+      "className": "ui-paginator-icon pi pi-caret-left"
+    },
+    {
+      "tag": "SPAN",
+      "text": "12345",
+      "className": "ui-paginator-pages"
+    },
+    {
+      "tag": "A",
+      "text": "1",
+      "className": "ui-paginator-page ui-paginator-element ui-state-default ui-corner-all ui-state-active ng-star-inserted"
+    },
+    {
+      "tag": "A",
+      "text": "2",
+      "className": "ui-paginator-page ui-paginator-element ui-state-default ui-corner-all ng-star-inserted"
+    },
+    {
+      "tag": "A",
+      "text": "3",
+      "className": "ui-paginator-page ui-paginator-element ui-state-default ui-corner-all ng-star-inserted"
+    }
+  ],
+  "bodyText": " Início\n Comunicações\n Sobre\n API\nTeor da comunicação\nTodas as instituições\nCNJ - Conselho Nacional de Justiça\nPJeCor - Corregedorias\nSistema Eletrônico de Execução Unificado\nCJF - Conselho da Justiça Federal\nCSJT - Conselho Superior da Justiça do Trabalho\nSTF - Supremo Tribunal Federal\nSTJ - Superior Tribunal de Justiça\nSTM - Superior Tribunal Militar\nTJAC - Tribunal de Justiça do Acre\nTJAL - Tribunal de Justiça de Alagoas\nTJAM - Tribunal de Justiça do Amazonas\nTJAP - Tribunal de Justiça do Amapá\nTJBA - Tribunal de Justiça da Bahia\nTJCE - Tribunal de Justiça do Ceará\nTJDFT - Tribunal de Justiça do Distrito Federal e Territórios\nTJES - Tribunal de Justiça do Espírito Santo\nTJGO - Tribunal de Justiça de Goiás\nTJMA - Tribunal de Justiça do Maranhão\nTJMG - Tribunal de Justiça de Minas Gerais\nTJMMG - Tribunal de Justiça Militar do Estado de Minas Gerais\nTJMRS - Tribunal de Justiça Militar do Estado do Rio Grande do sul\nTJMS - Tribunal de Justiça do Mato Grosso do Sul\nTJMSP - Tribunal de Justiça Militar do Estado de São Paulo\nTJMT - Tribunal de Justiça do Mato Grosso\nTJPA - Tribunal de Justiça do Pará\nTJPB - Tribunal de Justiça da Paraíba\nTJPE - Tribunal de Justiça de Pernambuco\nTJPI - Tribunal de Justiça do Piauí\nTJPR - Tribunal de Justiça do Paraná\nTJRJ - Tribunal de Justiça do Rio de Janeiro\nTJRN - Tribunal de Justiça do Rio Grande do Norte\nTJRO - Tribunal de Justiça de Rondônia\nTJRR - Tribunal de Justiça de Roraima\nTJRS - Tribunal de Justiça do Rio Grande do Sul\nTJSC - Tribunal de Justiça de Santa Catarina\nTJSE - Tribunal de Justiça de Sergipe\nTJSP - Tribunal de Justiça de São Paulo\nTJTO - Tribunal de Justiça do Estado de Tocantins\nTRE-AC - Tribunal Regional Eleitoral do Acre\nTRE-AL - Tribunal Regional Eleitoral de Alagoas\nTRE-AM - Tribunal Regional Eleitoral do Amazonas\nTRE-AP - Tribunal Regional Eleitoral do Amapá\nTRE-BA - Tribunal Regional Eleitoral da Bahia\nTRE-CE - Tribunal Regional Eleitoral do Ceará\nTRE-DF - Tribunal Regional Eleitoral do Distrito Federal e Territórios\nTRE-ES - Tribunal Regional Eleitoral do Espírito Santo\nTRE-GO - Tribunal Regional Eleitoral de Goiás\nTRE-MA - Tribunal Regional Eleitoral do Maranhão\nTRE-MG - Tribunal Regional Eleitoral de Minas Gerais\nTRE-MS - Tribunal Regional Eleitoral do Mato Grosso do Sul\nTRE-MT - Tribunal Regional Eleitoral do do Mato Grosso\nTRE-PA - Tribunal Regional Eleitoral do do Pará\nTRE-PB - Tribunal Regional Eleitoral da Paraíba\nTRE-PE - Tribunal Regional Eleitoral de Pernambuco\nTRE-PI - Tribunal Regional Eleitoral do Piauí\nTRE-PR - Tribunal Regional Eleitoral do Paraná\nTRE-RJ - Tribunal Regional Eleitoral do Rio de Janeiro\nTRE-RN - Tribunal Regional Eleitoral do Rio Grande do Norte\nTRE-RO - Tribunal Regional Eleitoral de Rondônia\nTRE-RR - Tribunal Regional Eleitoral de Roraima\nTRE-RS - Tribunal Regional Eleitoral do Rio Grande do Sul\nTRE-SC - Tribunal Regional Eleitoral de Santa Catarina\nTRE-SE - Tribunal Regional Eleitoral de Sergipe\nTRE-SP - Tribunal Regional Eleitoral de São Paulo\nTRE-TO - Tribunal Regional Eleitoral de Tocantins\nTRF1 - Tribunal Regional Federal da 1ª Região\nTRF2 - Tribunal Regional Federal da 2ª Região\nTRF3 - Tribunal Regional Federal da 3ª Região\nTRF4 - Tribunal Regional Federal da 4ª Região\nTRF5 - Tribunal Regional Federal da 5ª Região\nTRF6 - Tribunal Regional Federal da 6ª Região\nTRT1 - Tribunal Regional do Trabalho da 1ª Região\nTRT10 - Tribunal Regional do Trabalho da 10ª Região\nTRT11 - Tribunal Regional do Trabalho da 11ª Região\nTRT12 - Tribunal Regional do Trabalho da 12ª Região\nTRT13 - Tribunal Regional do Trabalho da 13ª Região\nTRT14 - Tribunal Regional do Trabalho da 14ª Região\nTRT15 - Tribunal Regional do Trabalho da 15ª Região\nTRT16 - Tribunal Regional do Trabalho da 16ª Região\nTRT17 - Tribunal Regional do Trabalho da 17ª Região\nTRT18 - Tribunal Regional do Trabalho da 18ª Região\nTRT19 - Tribunal Regional do Trabalho da 19ª Região\nTRT2 - Tribunal Regional do Trabalho da 2ª Região\nTRT20 - Tribunal Regional do Trabalho da 20ª Região\nTRT21 - Tribunal Regional do Trabalho da 21ª Região\nTRT22 - Tribunal Regional do Trabalho da 22ª Região\nTRT23 - Tribunal Regional do Trabalho da 23ª Região\nTRT24 - Tribunal Regional do Trabalho da 24ª Região\nTRT3 - Tribunal Regional do Trabalho da 3ª Região\nTRT4 - Tribunal Regional do Trabalho da 4ª Região\nTRT5 - Tribunal Regional do Trabalho da 5ª Região\nTRT6 - Tribunal Regional do Trabalho da 6ª Região\nTRT7 - Tribunal Regional do Trabalho da 7ª Região\nTRT8 - Tribunal Regional do Trabalho da 8ª Região\nTRT9 - Tribunal Regional do Trabalho da 9ª Região\nTSE - Tribunal Superior Eleitoral\nTST - Tribunal Superior do Trabalho\nTodos os órgãos\nTodos os meios\nPlataforma de Editais\nDiário de Justiça Eletrônico\nData inicial\nData final\nNº de processo\nNome da parte\nNome do advogado\nNº da OAB\nUF da OAB\nVoltar\nLimpar Filtros\nPesquisar\n12345\nCJF\n1\nPJeCor\n1\nSEEU\n1\nSTJ\n1\nSTM\n1\nProcesso 5010842-67.2024.4.03.6183\nÓrgão: PRESIDÊNCIA\nData de disponibilização: 26/03/2026\nTipo de comunicação: Citação\nMeio: Diário de Just"
+}

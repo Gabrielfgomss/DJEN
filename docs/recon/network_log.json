@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://comunica.pje.jus.br/consulta?dataDisponibilizacaoInicio=2026-03-26&dataDisponibilizacaoFim=2026-03-26",
+    "method": "GET",
+    "resource_type": "document",
+    "post_data": null
+  },
+  {
+    "url": "https://comunica.pje.jus.br/assets/config/config.json",
+    "method": "GET",
+    "resource_type": "xhr",
+    "post_data": null
+  },
+  {
+    "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?pagina=1&itensPorPagina=5",
+    "method": "GET",
+    "resource_type": "xhr",
+    "post_data": null
+  },
+  {
+    "url": "https://comunica.pje.jus.br/assets/data/tribunais.json",
+    "method": "GET",
+    "resource_type": "xhr",
+    "post_data": null
+  },
+  {
+    "url": "https://comunica.pje.jus.br/assets/data/tipos.json",
+    "method": "GET",
+    "resource_type": "xhr",
+    "post_data": null
+  },
+  {
+    "url": "https://comunica.pje.jus.br/assets/data/meios.json",
+    "method": "GET",
+    "resource_type": "xhr",
+    "post_data": null
+  },
+  {
+    "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?pagina=1&itensPorPagina=5",
+    "method": "GET",
+    "resource_type": "xhr",
+    "post_data": null
+  },
+  {
+    "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?pagina=1&itensPorPagina=5&dataDisponibilizacaoInicio=2026-03-26&dataDisponibilizacaoFim=2026-03-26",
+    "method": "GET",
+    "resource_type": "xhr",
+    "post_data": null
+  }
+]

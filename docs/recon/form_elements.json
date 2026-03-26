@@ -1,0 +1,963 @@
+[
+  {
+    "tag": "button",
+    "type": "submit",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "",
+    "value": "",
+    "options": [],
+    "visible": false,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    }
+  },
+  {
+    "tag": "button",
+    "type": "submit",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "mat-focus-indicator btn-attach mat-icon-button mat-button-base mat-primary",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 0,
+      "y": -1.203125,
+      "width": 45,
+      "height": 64,
+      "top": -1.203125,
+      "right": 45,
+      "bottom": 62.796875,
+      "left": 0
+    }
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "name": "",
+    "id": "mat-input-9",
+    "placeholder": "Pesquisa (Ctrl + Alt + 3)",
+    "ariaLabel": "",
+    "className": "mat-input-element mat-form-field-autofill-control search-menu ng-untouched ng-pristine ng-valid cdk-text-field-autofill-monitored",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": -280,
+      "y": 70.796875,
+      "width": 313,
+      "height": 77,
+      "top": 70.796875,
+      "right": 33,
+      "bottom": 147.796875,
+      "left": -280
+    }
+  },
+  {
+    "tag": "button",
+    "type": "button",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "Abri menu de navegação",
+    "className": "mat-focus-indicator mat-tooltip-trigger btn-hamburger hamburger--slider mat-flat-button mat-button-base mat-primary",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 64,
+      "height": 63,
+      "top": 0,
+      "right": 64,
+      "bottom": 63,
+      "left": 0
+    }
+  },
+  {
+    "tag": "button",
+    "type": "submit",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "Acessibilidade",
+    "className": "mat-focus-indicator mat-tooltip-trigger mat-menu-trigger mat-icon-button mat-button-base mat-primary",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 1214,
+      "y": 10,
+      "width": 50,
+      "height": 40,
+      "top": 10,
+      "right": 1264,
+      "bottom": 50,
+      "left": 1214
+    }
+  },
+  {
+    "tag": "button",
+    "type": "submit",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "mat-focus-indicator nav-mobile is-mobile mat-fab mat-button-base mat-accent",
+    "value": "",
+    "options": [],
+    "visible": false,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    }
+  },
+  {
+    "tag": "button",
+    "type": "submit",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "ui-button-secondary flat mobile-filtro ui-button ui-widget ui-state-default ui-corner-all ui-button-text-empty",
+    "value": "",
+    "options": [],
+    "visible": false,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    }
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "name": "",
+    "id": "mat-input-1",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "mat-input-element mat-form-field-autofill-control ng-tns-c22-1 ng-untouched ng-pristine ng-valid cdk-text-field-autofill-monitored",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 29,
+      "y": 121,
+      "width": 233.75,
+      "height": 18,
+      "top": 121,
+      "right": 262.75,
+      "bottom": 139,
+      "left": 29
+    }
+  },
+  {
+    "tag": "select",
+    "type": "select-one",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "ng-untouched ng-pristine ng-valid",
+    "value": "0: null",
+    "options": [
+      {
+        "value": "0: null",
+        "text": "Todas as instituições"
+      },
+      {
+        "value": "1: CNJ",
+        "text": "CNJ - Conselho Nacional de Justiça"
+      },
+      {
+        "value": "2: PJeCor",
+        "text": "PJeCor - Corregedorias"
+      },
+      {
+        "value": "3: SEEU",
+        "text": "Sistema Eletrônico de Execução Unificado"
+      },
+      {
+        "value": "4: CJF",
+        "text": "CJF - Conselho da Justiça Federal"
+      },
+      {
+        "value": "5: CSJT",
+        "text": "CSJT - Conselho Superior da Justiça do Trabalho"
+      },
+      {
+        "value": "6: STF",
+        "text": "STF - Supremo Tribunal Federal"
+      },
+      {
+        "value": "7: STJ",
+        "text": "STJ - Superior Tribunal de Justiça"
+      },
+      {
+        "value": "8: STM",
+        "text": "STM - Superior Tribunal Militar"
+      },
+      {
+        "value": "9: TJAC",
+        "text": "TJAC - Tribunal de Justiça do Acre"
+      },
+      {
+        "value": "10: TJAL",
+        "text": "TJAL - Tribunal de Justiça de Alagoas"
+      },
+      {
+        "value": "11: TJAM",
+        "text": "TJAM - Tribunal de Justiça do Amazonas"
+      },
+      {
+        "value": "12: TJAP",
+        "text": "TJAP - Tribunal de Justiça do Amapá"
+      },
+      {
+        "value": "13: TJBA",
+        "text": "TJBA - Tribunal de Justiça da Bahia"
+      },
+      {
+        "value": "14: TJCE",
+        "text": "TJCE - Tribunal de Justiça do Ceará"
+      },
+      {
+        "value": "15: TJDFT",
+        "text": "TJDFT - Tribunal de Justiça do Distrito Federal e Territórios"
+      },
+      {
+        "value": "16: TJES",
+        "text": "TJES - Tribunal de Justiça do Espírito Santo"
+      },
+      {
+        "value": "17: TJGO",
+        "text": "TJGO - Tribunal de Justiça de Goiás"
+      },
+      {
+        "value": "18: TJMA",
+        "text": "TJMA - Tribunal de Justiça do Maranhão"
+      },
+      {
+        "value": "19: TJMG",
+        "text": "TJMG - Tribunal de Justiça de Minas Gerais"
+      },
+      {
+        "value": "20: TJMMG",
+        "text": "TJMMG - Tribunal de Justiça Militar do Estado de Minas Gerais"
+      },
+      {
+        "value": "21: TJMRS",
+        "text": "TJMRS - Tribunal de Justiça Militar do Estado do Rio Grande do sul"
+      },
+      {
+        "value": "22: TJMS",
+        "text": "TJMS - Tribunal de Justiça do Mato Grosso do Sul"
+      },
+      {
+        "value": "23: TJMSP",
+        "text": "TJMSP - Tribunal de Justiça Militar do Estado de São Paulo"
+      },
+      {
+        "value": "24: TJMT",
+        "text": "TJMT - Tribunal de Justiça do Mato Grosso"
+      },
+      {
+        "value": "25: TJPA",
+        "text": "TJPA - Tribunal de Justiça do Pará"
+      },
+      {
+        "value": "26: TJPB",
+        "text": "TJPB - Tribunal de Justiça da Paraíba"
+      },
+      {
+        "value": "27: TJPE",
+        "text": "TJPE - Tribunal de Justiça de Pernambuco"
+      },
+      {
+        "value": "28: TJPI",
+        "text": "TJPI - Tribunal de Justiça do Piauí"
+      },
+      {
+        "value": "29: TJPR",
+        "text": "TJPR - Tribunal de Justiça do Paraná"
+      },
+      {
+        "value": "30: TJRJ",
+        "text": "TJRJ - Tribunal de Justiça do Rio de Janeiro"
+      },
+      {
+        "value": "31: TJRN",
+        "text": "TJRN - Tribunal de Justiça do Rio Grande do Norte"
+      },
+      {
+        "value": "32: TJRO",
+        "text": "TJRO - Tribunal de Justiça de Rondônia"
+      },
+      {
+        "value": "33: TJRR",
+        "text": "TJRR - Tribunal de Justiça de Roraima"
+      },
+      {
+        "value": "34: TJRS",
+        "text": "TJRS - Tribunal de Justiça do Rio Grande do Sul"
+      },
+      {
+        "value": "35: TJSC",
+        "text": "TJSC - Tribunal de Justiça de Santa Catarina"
+      },
+      {
+        "value": "36: TJSE",
+        "text": "TJSE - Tribunal de Justiça de Sergipe"
+      },
+      {
+        "value": "37: TJSP",
+        "text": "TJSP - Tribunal de Justiça de São Paulo"
+      },
+      {
+        "value": "38: TJTO",
+        "text": "TJTO - Tribunal de Justiça do Estado de Tocantins"
+      },
+      {
+        "value": "39: TRE-AC",
+        "text": "TRE-AC - Tribunal Regional Eleitoral do Acre"
+      },
+      {
+        "value": "40: TRE-AL",
+        "text": "TRE-AL - Tribunal Regional Eleitoral de Alagoas"
+      },
+      {
+        "value": "41: TRE-AM",
+        "text": "TRE-AM - Tribunal Regional Eleitoral do Amazonas"
+      },
+      {
+        "value": "42: TRE-AP",
+        "text": "TRE-AP - Tribunal Regional Eleitoral do Amapá"
+      },
+      {
+        "value": "43: TRE-BA",
+        "text": "TRE-BA - Tribunal Regional Eleitoral da Bahia"
+      },
+      {
+        "value": "44: TRE-CE",
+        "text": "TRE-CE - Tribunal Regional Eleitoral do Ceará"
+      },
+      {
+        "value": "45: TRE-DF",
+        "text": "TRE-DF - Tribunal Regional Eleitoral do Distrito Federal e Territórios"
+      },
+      {
+        "value": "46: TRE-ES",
+        "text": "TRE-ES - Tribunal Regional Eleitoral do Espírito Santo"
+      },
+      {
+        "value": "47: TRE-GO",
+        "text": "TRE-GO - Tribunal Regional Eleitoral de Goiás"
+      },
+      {
+        "value": "48: TRE-MA",
+        "text": "TRE-MA - Tribunal Regional Eleitoral do Maranhão"
+      },
+      {
+        "value": "49: TRE-MG",
+        "text": "TRE-MG - Tribunal Regional Eleitoral de Minas Gerais"
+      },
+      {
+        "value": "50: TRE-MS",
+        "text": "TRE-MS - Tribunal Regional Eleitoral do Mato Grosso do Sul"
+      },
+      {
+        "value": "51: TRE-MT",
+        "text": "TRE-MT - Tribunal Regional Eleitoral do do Mato Grosso"
+      },
+      {
+        "value": "52: TRE-PA",
+        "text": "TRE-PA - Tribunal Regional Eleitoral do do Pará"
+      },
+      {
+        "value": "53: TRE-PB",
+        "text": "TRE-PB - Tribunal Regional Eleitoral da Paraíba"
+      },
+      {
+        "value": "54: TRE-PE",
+        "text": "TRE-PE - Tribunal Regional Eleitoral de Pernambuco"
+      },
+      {
+        "value": "55: TRE-PI",
+        "text": "TRE-PI - Tribunal Regional Eleitoral do Piauí"
+      },
+      {
+        "value": "56: TRE-PR",
+        "text": "TRE-PR - Tribunal Regional Eleitoral do Paraná"
+      },
+      {
+        "value": "57: TRE-RJ",
+        "text": "TRE-RJ - Tribunal Regional Eleitoral do Rio de Janeiro"
+      },
+      {
+        "value": "58: TRE-RN",
+        "text": "TRE-RN - Tribunal Regional Eleitoral do Rio Grande do Norte"
+      },
+      {
+        "value": "59: TRE-RO",
+        "text": "TRE-RO - Tribunal Regional Eleitoral de Rondônia"
+      },
+      {
+        "value": "60: TRE-RR",
+        "text": "TRE-RR - Tribunal Regional Eleitoral de Roraima"
+      },
+      {
+        "value": "61: TRE-RS",
+        "text": "TRE-RS - Tribunal Regional Eleitoral do Rio Grande do Sul"
+      },
+      {
+        "value": "62: TRE-SC",
+        "text": "TRE-SC - Tribunal Regional Eleitoral de Santa Catarina"
+      },
+      {
+        "value": "63: TRE-SE",
+        "text": "TRE-SE - Tribunal Regional Eleitoral de Sergipe"
+      },
+      {
+        "value": "64: TRE-SP",
+        "text": "TRE-SP - Tribunal Regional Eleitoral de São Paulo"
+      },
+      {
+        "value": "65: TRE-TO",
+        "text": "TRE-TO - Tribunal Regional Eleitoral de Tocantins"
+      },
+      {
+        "value": "66: TRF1",
+        "text": "TRF1 - Tribunal Regional Federal da 1ª Região"
+      },
+      {
+        "value": "67: TRF2",
+        "text": "TRF2 - Tribunal Regional Federal da 2ª Região"
+      },
+      {
+        "value": "68: TRF3",
+        "text": "TRF3 - Tribunal Regional Federal da 3ª Região"
+      },
+      {
+        "value": "69: TRF4",
+        "text": "TRF4 - Tribunal Regional Federal da 4ª Região"
+      },
+      {
+        "value": "70: TRF5",
+        "text": "TRF5 - Tribunal Regional Federal da 5ª Região"
+      },
+      {
+        "value": "71: TRF6",
+        "text": "TRF6 - Tribunal Regional Federal da 6ª Região"
+      },
+      {
+        "value": "72: TRT1",
+        "text": "TRT1 - Tribunal Regional do Trabalho da 1ª Região"
+      },
+      {
+        "value": "73: TRT10",
+        "text": "TRT10 - Tribunal Regional do Trabalho da 10ª Região"
+      },
+      {
+        "value": "74: TRT11",
+        "text": "TRT11 - Tribunal Regional do Trabalho da 11ª Região"
+      },
+      {
+        "value": "75: TRT12",
+        "text": "TRT12 - Tribunal Regional do Trabalho da 12ª Região"
+      },
+      {
+        "value": "76: TRT13",
+        "text": "TRT13 - Tribunal Regional do Trabalho da 13ª Região"
+      },
+      {
+        "value": "77: TRT14",
+        "text": "TRT14 - Tribunal Regional do Trabalho da 14ª Região"
+      },
+      {
+        "value": "78: TRT15",
+        "text": "TRT15 - Tribunal Regional do Trabalho da 15ª Região"
+      },
+      {
+        "value": "79: TRT16",
+        "text": "TRT16 - Tribunal Regional do Trabalho da 16ª Região"
+      },
+      {
+        "value": "80: TRT17",
+        "text": "TRT17 - Tribunal Regional do Trabalho da 17ª Região"
+      },
+      {
+        "value": "81: TRT18",
+        "text": "TRT18 - Tribunal Regional do Trabalho da 18ª Região"
+      },
+      {
+        "value": "82: TRT19",
+        "text": "TRT19 - Tribunal Regional do Trabalho da 19ª Região"
+      },
+      {
+        "value": "83: TRT2",
+        "text": "TRT2 - Tribunal Regional do Trabalho da 2ª Região"
+      },
+      {
+        "value": "84: TRT20",
+        "text": "TRT20 - Tribunal Regional do Trabalho da 20ª Região"
+      },
+      {
+        "value": "85: TRT21",
+        "text": "TRT21 - Tribunal Regional do Trabalho da 21ª Região"
+      },
+      {
+        "value": "86: TRT22",
+        "text": "TRT22 - Tribunal Regional do Trabalho da 22ª Região"
+      },
+      {
+        "value": "87: TRT23",
+        "text": "TRT23 - Tribunal Regional do Trabalho da 23ª Região"
+      },
+      {
+        "value": "88: TRT24",
+        "text": "TRT24 - Tribunal Regional do Trabalho da 24ª Região"
+      },
+      {
+        "value": "89: TRT3",
+        "text": "TRT3 - Tribunal Regional do Trabalho da 3ª Região"
+      },
+      {
+        "value": "90: TRT4",
+        "text": "TRT4 - Tribunal Regional do Trabalho da 4ª Região"
+      },
+      {
+        "value": "91: TRT5",
+        "text": "TRT5 - Tribunal Regional do Trabalho da 5ª Região"
+      },
+      {
+        "value": "92: TRT6",
+        "text": "TRT6 - Tribunal Regional do Trabalho da 6ª Região"
+      },
+      {
+        "value": "93: TRT7",
+        "text": "TRT7 - Tribunal Regional do Trabalho da 7ª Região"
+      },
+      {
+        "value": "94: TRT8",
+        "text": "TRT8 - Tribunal Regional do Trabalho da 8ª Região"
+      },
+      {
+        "value": "95: TRT9",
+        "text": "TRT9 - Tribunal Regional do Trabalho da 9ª Região"
+      },
+      {
+        "value": "96: TSE",
+        "text": "TSE - Tribunal Superior Eleitoral"
+      },
+      {
+        "value": "97: TST",
+        "text": "TST - Tribunal Superior do Trabalho"
+      }
+    ],
+    "visible": true,
+    "rect": {
+      "x": 17,
+      "y": 179,
+      "width": 257.75,
+      "height": 55,
+      "top": 179,
+      "right": 274.75,
+      "bottom": 234,
+      "left": 17
+    }
+  },
+  {
+    "tag": "select",
+    "type": "select-one",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "ng-untouched ng-pristine ng-valid",
+    "value": "0: null",
+    "options": [
+      {
+        "value": "0: null",
+        "text": "Todos os órgãos"
+      }
+    ],
+    "visible": true,
+    "rect": {
+      "x": 17,
+      "y": 258,
+      "width": 257.75,
+      "height": 55,
+      "top": 258,
+      "right": 274.75,
+      "bottom": 313,
+      "left": 17
+    }
+  },
+  {
+    "tag": "select",
+    "type": "select-one",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "ng-untouched ng-pristine ng-valid",
+    "value": "0: null",
+    "options": [
+      {
+        "value": "0: null",
+        "text": "Todos os meios"
+      },
+      {
+        "value": "1: E",
+        "text": "Plataforma de Editais"
+      },
+      {
+        "value": "2: D",
+        "text": "Diário de Justiça Eletrônico"
+      }
+    ],
+    "visible": true,
+    "rect": {
+      "x": 17,
+      "y": 337,
+      "width": 257.75,
+      "height": 55,
+      "top": 337,
+      "right": 274.75,
+      "bottom": 392,
+      "left": 17
+    }
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "name": "",
+    "id": "mat-input-2",
+    "placeholder": "__/__/____",
+    "ariaLabel": "",
+    "className": "mat-input-element mat-form-field-autofill-control mat-datepicker-input ng-tns-c22-2 ng-untouched ng-pristine ng-valid cdk-text-field-autofill-monitored",
+    "value": "26/03/2026",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 29,
+      "y": 457,
+      "width": 58.375,
+      "height": 18,
+      "top": 457,
+      "right": 87.375,
+      "bottom": 475,
+      "left": 29
+    }
+  },
+  {
+    "tag": "button",
+    "type": "button",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "Open calendar",
+    "className": "mat-focus-indicator mat-icon-button mat-button-base",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 87.375,
+      "y": 440,
+      "width": 40,
+      "height": 40,
+      "top": 440,
+      "right": 127.375,
+      "bottom": 480,
+      "left": 87.375
+    }
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "name": "",
+    "id": "mat-input-3",
+    "placeholder": "__/__/____",
+    "ariaLabel": "",
+    "className": "mat-input-element mat-form-field-autofill-control mat-datepicker-input ng-tns-c22-3 ng-untouched ng-pristine ng-valid cdk-text-field-autofill-monitored",
+    "value": "26/03/2026",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 165.375,
+      "y": 457,
+      "width": 58.375,
+      "height": 18,
+      "top": 457,
+      "right": 223.75,
+      "bottom": 475,
+      "left": 165.375
+    }
+  },
+  {
+    "tag": "button",
+    "type": "button",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "Open calendar",
+    "className": "mat-focus-indicator mat-icon-button mat-button-base",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 223.75,
+      "y": 440,
+      "width": 40,
+      "height": 40,
+      "top": 440,
+      "right": 263.75,
+      "bottom": 480,
+      "left": 223.75
+    }
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "name": "",
+    "id": "mat-input-4",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "mat-input-element mat-form-field-autofill-control ng-tns-c22-4 ng-untouched ng-pristine ng-valid cdk-text-field-autofill-monitored",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 29,
+      "y": 556,
+      "width": 233.75,
+      "height": 18,
+      "top": 556,
+      "right": 262.75,
+      "bottom": 574,
+      "left": 29
+    }
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "name": "",
+    "id": "mat-input-5",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "mat-input-element mat-form-field-autofill-control ng-tns-c22-5 ng-untouched ng-pristine ng-valid cdk-text-field-autofill-monitored",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 29,
+      "y": 655,
+      "width": 233.75,
+      "height": 18,
+      "top": 655,
+      "right": 262.75,
+      "bottom": 673,
+      "left": 29
+    }
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "name": "",
+    "id": "mat-input-6",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "mat-input-element mat-form-field-autofill-control ng-tns-c22-6 ng-untouched ng-pristine ng-valid cdk-text-field-autofill-monitored",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 29,
+      "y": 754,
+      "width": 233.75,
+      "height": 18,
+      "top": 754,
+      "right": 262.75,
+      "bottom": 772,
+      "left": 29
+    }
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "name": "",
+    "id": "mat-input-7",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "mat-input-element mat-form-field-autofill-control ng-tns-c22-7 ng-untouched ng-pristine ng-valid cdk-text-field-autofill-monitored",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 29,
+      "y": 853,
+      "width": 233.75,
+      "height": 18,
+      "top": 853,
+      "right": 262.75,
+      "bottom": 871,
+      "left": 29
+    }
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "name": "",
+    "id": "mat-input-8",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "mat-input-element mat-form-field-autofill-control ng-tns-c22-8 ng-untouched ng-pristine ng-valid cdk-text-field-autofill-monitored",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 29,
+      "y": 952,
+      "width": 233.75,
+      "height": 18,
+      "top": 952,
+      "right": 262.75,
+      "bottom": 970,
+      "left": 29
+    }
+  },
+  {
+    "tag": "button",
+    "type": "button",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "ui-button-secondary flat ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 9,
+      "y": 1002,
+      "width": 80.578125,
+      "height": 34.28125,
+      "top": 1002,
+      "right": 89.578125,
+      "bottom": 1036.28125,
+      "left": 9
+    }
+  },
+  {
+    "tag": "button",
+    "type": "button",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "ui-button-secondary flat ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 105.578125,
+      "y": 1002,
+      "width": 80.578125,
+      "height": 34.28125,
+      "top": 1002,
+      "right": 186.15625,
+      "bottom": 1036.28125,
+      "left": 105.578125
+    }
+  },
+  {
+    "tag": "button",
+    "type": "button",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "",
+    "className": "ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 202.15625,
+      "y": 1002,
+      "width": 80.578125,
+      "height": 34.28125,
+      "top": 1002,
+      "right": 282.734375,
+      "bottom": 1036.28125,
+      "left": 202.15625
+    }
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "name": "",
+    "id": "",
+    "placeholder": "",
+    "ariaLabel": "5",
+    "className": "ng-tns-c222-9",
+    "value": "",
+    "options": [],
+    "visible": true,
+    "rect": {
+      "x": 1041.390625,
+      "y": 119.265625,
+      "width": 0,
+      "height": 0,
+      "top": 119.265625,
+      "right": 1041.390625,
+      "bottom": 119.265625,
+      "left": 1041.390625
+    }
+  },
+  {
+    "tag": "input",
+    "type": "text",
+    "name": "",
+    "id": "mat-input-0",
+    "placeholder": "Pesquisa (Ctrl + Alt + 3)",
+    "ariaLabel": "",
+    "className": "mat-input-element mat-form-field-autofill-control search-menu ng-untouched ng-pristine ng-valid cdk-text-field-autofill-monitored",
+    "value": "",
+    "options": [],
+    "visible": false,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    }
+  }
+]

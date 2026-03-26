@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:app.swaggerhub.com)",
+      "WebFetch(domain:gateway.stg.cloud.pje.jus.br)",
+      "WebFetch(domain:comunicaapi.pje.jus.br)",
+      "WebFetch(domain:www.cnj.jus.br)",
+      "WebFetch(domain:comunica.pje.jus.br)",
+      "WebFetch(domain:docs.pdpj.jus.br)",
+      "Bash(docker info:*)",
+      "Bash(where docker:*)",
+      "Bash(alembic revision:*)",
+      "Bash(playwright install:*)",
+      "Bash(source backend/.venv/Scripts/activate)",
+      "Bash(python scripts/explore_site.py)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
