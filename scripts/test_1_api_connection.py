@@ -18,6 +18,17 @@ API_BASE = "https://comunicaapi.pje.jus.br/api/v1/comunicacao"
 RATE_LIMIT_DELAY = 3.5  # 20 requisições por minuto = 1 req a cada 3 segundos
 
 
+def clean_for_excel(value):
+    """Remove caracteres inválidos para Excel"""
+    if not isinstance(value, str):
+        return value
+    
+    # Remover caracteres de controle que causam erro no Excel
+    # \x00-\x08, \x0b-\x0c, \x0e-\x1f são caracteres de controle inválidos
+    cleaned = ''.join(char for char in value if ord(char) >= 0x20 or char in '\t\n\r')
+    return cleaned
+
+
 def flatten_dict(d, parent_key='', sep='_'):
     """Flatten nested dictionary for Excel export"""
     items = []
@@ -63,7 +74,8 @@ def write_key_value_pairs(ws, data, start_row=2):
     
     for key, value in data.items():
         ws[f'A{row}'] = str(key)
-        ws[f'B{row}'] = str(value)[:32000]  # Excel cell limit
+        # Limpar caracteres inválidos para Excel
+        ws[f'B{row}'] = clean_for_excel(str(value)[:32000]) if value else ''
         ws.row_dimensions[row].height = None
         if len(str(value)) > 100:
             ws[f'B{row}'].alignment = Alignment(wrap_text=True)
@@ -103,7 +115,9 @@ def write_records_table(ws, records, start_row=2):
     for row_idx, record in enumerate(flattened_records, start_row + 1):
         for col_idx, key in enumerate(all_keys, 1):
             cell = ws.cell(row=row_idx, column=col_idx)
-            cell.value = record.get(key, '')
+            value = record.get(key, '')
+            # Limpar caracteres inválidos para Excel
+            cell.value = clean_for_excel(str(value)) if value else ''
             cell.alignment = Alignment(wrap_text=True, horizontal='left', vertical='top')
     
     # Adjust column widths
@@ -260,7 +274,7 @@ async def main():
         
         # ========== TESTE 1: Busca por tribunal e data COM PAGINAÇÃO ==========
         print("\n[1] Buscando TODAS comunicacoes do TJAM em 2026-03-25...")
-        data_fixa = "2026-03-25"
+        data_fixa = "2026-03-27"
         params1 = {
             "siglaTribunal": "TJAM",
             "dataDisponibilizacaoInicio": data_fixa,
